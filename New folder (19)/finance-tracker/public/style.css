@@ -1,0 +1,64 @@
+:root {
+    --income-color: #2ecc71;
+    --expense-color: #e74c3c;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 380px;
+    text-align: center;
+}
+
+.dashboard {
+    background: #222;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+#totalBalance { margin: 5px 0; font-size: 32px; }
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #444;
+    padding-top: 10px;
+}
+
+.plus { color: var(--income-color); font-weight: bold; }
+.minus { color: var(--expense-color); font-weight: bold; }
+
+canvas { margin: 15px 0; }
+
+.form { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+input, select, button { padding: 12px; border-radius: 8px; border: 1px solid #ddd; }
+button { background: #333; color: white; border: none; cursor: pointer; font-weight: bold; }
+button:hover { background: #555; }
+
+.list { list-style: none; padding: 0; margin-top: 20px; }
+.list li {
+    background: #f9f9f9;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #333;
+}
+
+.info { display: flex; flex-direction: column; text-align: left; }
+.date { font-size: 10px; color: #888; text-transform: uppercase; }

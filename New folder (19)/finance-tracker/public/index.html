@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Finance Tracker</h1>
+
+        <div class="dashboard">
+            <h3>Total Balance</h3>
+            <h1 id="totalBalance">₦0.00</h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <small>Income</small>
+                    <p id="totalIncome" class="plus">₦0.00</p>
+                </div>
+                <div class="stat-item">
+                    <small>Expenses</small>
+                    <p id="totalExpenses" class="minus">₦0.00</p>
+                </div>
+            </div>
+        </div>
+
+        <canvas id="myCanvas" width="200" height="200"></canvas>
+
+        <div class="form">
+            <h3>New Transaction</h3>
+            <input type="text" id="text" placeholder="Description">
+            <input type="number" id="amount" placeholder="Amount (₦)">
+            <select id="type">
+                <option value="income">Income (+)</option>
+                <option value="expense">Expense (-)</option>
+            </select>
+            <button id="addBtn">Save Transaction</button>
+        </div>
+
+        <div class="history">
+            <h3>History</h3>
+            <ul id="list" class="list"></ul>
+        </div>
+    </div>
+
+    <script src="chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
